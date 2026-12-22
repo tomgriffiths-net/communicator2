@@ -1,0 +1,12 @@
+{
+    "id": "communicator2",
+    "version": "1.0.0",
+    "author": "tom",
+    "name": "Communicator 2",
+    "dependencies": [],
+    "minCliVersion": "2.8.0",
+    "minPhpVersion": "8.3.0",
+    "operatingSystems": [],
+    "architectures": [],
+    "description": "Talks to communicator2_server on this PC and others: calls, many calls at once, files and folders, encrypted, with a password that's never sent"
+}
